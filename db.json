@@ -1,0 +1,29 @@
+{
+  "users": [
+    {
+      "id": "1773121475470",
+      "firstname": "dhakshayani",
+      "lastname": "Manohar",
+      "email": "dhakshayanimanohar@gmail.com"
+    },
+    {
+      "id": "1773124882021",
+      "firstname": "Mohankumar",
+      "lastname": "T",
+      "email": "mohan@gamil.com"
+    },
+    {
+      "firstname": "vignesh",
+      "lastname": "O.R",
+      "email": "vicky@gmail.com",
+      "id": "1773125144373"
+    },
+    {
+      "id": 1773126123407,
+      "firstname": "anish",
+      "lastname": "v",
+      "email": "anish@gmail.com"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
